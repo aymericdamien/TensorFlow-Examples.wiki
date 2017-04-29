@@ -12,9 +12,9 @@
  - 3_NeuralNetworks/bidirectional_rnn.py ( Iter 99840 )
    * cpu only : 1 m 14 s
    * gpu : 0 m 55 s
- - 3_NeuralNetworks/convolutional_network.py ( Iter 199680 )
-   * cpu only : 14 m 17 s
-   * gpu : 1 m 12 s
+ - **3_NeuralNetworks/convolutional_network.py** ( Iter 199680 )
+   * **cpu only : 14 m 17 s**
+   * **gpu : 1 m 12 s**
  - 3_NeuralNetworks/dynamic_rnn.py ( Iter 999680 )
    * cpu only : 6 m 10 s, 6 m 14 s
    * gpu : 3 m 23 s

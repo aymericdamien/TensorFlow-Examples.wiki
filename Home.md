@@ -14,7 +14,7 @@
    * gpu : 0 m 55 s
  - **3_NeuralNetworks/convolutional_network.py** 
    * **cpu only : 14 m 17 s**
-   * **gpu : 1 m 12 s**
+   * **gpu : 0 m 16 s**
  - 3_NeuralNetworks/dynamic_rnn.py 
    * cpu only : 6 m 10 s, 6 m 14 s
    * gpu : 3 m 23 s

@@ -8,7 +8,7 @@
 ### https://github.com/aymericdamien/TensorFlow-Examples
  - 3_NeuralNetworks/autoencoder.py
    * cpu only : 2 m 7 s
-   * gpu : 1 m 27 s
+   * gpu : 0 m 18 s
  - 3_NeuralNetworks/bidirectional_rnn.py 
    * cpu only : 1 m 14 s
    * gpu : 0 m 55 s

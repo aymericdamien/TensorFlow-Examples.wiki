@@ -1,7 +1,7 @@
-## tensorflow, tensorflow-gpu 성능테스트
+## tensorflow vs tensorflow-gpu
  - Windows 10 
  - CPU : i3-3225
- - GPU : 이엠텍 gtx 1080 super jet 
+ - GPU : emtek gtx 1080 super jet 
  - python : Anaconda3-4.2.0-Windows-x86_64
  - https://www.tensorflow.org/install/install_windows
 

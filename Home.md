@@ -10,7 +10,7 @@
    * cpu only : 2 m 7 s
    * gpu : 0 m 18 s
  - 3_NeuralNetworks/bidirectional_rnn.py 
-   * cpu only : 1 m 14 s
+   * cpu only : 1 m 3 s
    * gpu : 0 m 55 s
  - **3_NeuralNetworks/convolutional_network.py** 
    * **cpu only : 14 m 17 s**
